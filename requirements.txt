@@ -1,0 +1,22 @@
+# Core LangGraph + LangChain
+langgraph>=0.4.0
+langchain-core>=0.3.0
+langchain-openai>=0.3.0
+
+# GitHub API client
+PyGithub>=2.6.0
+
+# Environment variables
+python-dotenv>=1.1.0
+
+# Rich terminal UI
+rich>=14.0.0
+
+# Optional: Anthropic (uncomment if you want Claude)
+# langchain-anthropic>=0.3.0
+
+# Optional: Google Gemini
+# langchain-google-genai>=2.0.0
+
+# Optional: Groq (fast free inference)
+# langchain-groq>=0.3.0

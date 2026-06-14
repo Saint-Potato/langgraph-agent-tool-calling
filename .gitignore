@@ -1,0 +1,29 @@
+# Environment variables — NEVER commit API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# LangSmith / LangChain tracing (optional)
+.langchain/
+
+# OS
+.DS_Store
+Thumbs.db
